@@ -1,0 +1,40 @@
+.container{
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.content-wrapper{
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.pisu-wrapper{
+  position: absolute;
+  z-index: 0;
+  top: 200px;
+  left: 10%;
+  width: 80%;
+  height: auto;
+}
+
+.camera-wrapper{
+  position: absolute;
+  z-index: -1;
+  top: 250px;
+  right: -1460px;
+   width: 110%;
+  height: auto;
+}
+
+.broaste-wrapper{
+  position: absolute;
+  z-index: -1;
+  bottom: -100px;
+  left: 10px;
+  width: 4000px;
+  height: auto;
+}
