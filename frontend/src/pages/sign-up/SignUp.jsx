@@ -15,6 +15,16 @@ export default function SignUpPage() {
     const [rememberpassword, setRememberPassword] = useState();
     const [rememberconfirmpass, setRememberConfirmPass] = useState();
 
+    const server = 'http://localhost:6969/user-post'
+    async function handlesignUp(nume, parola){
+        const croiImiDaTigari = await fetch(server + '/user-post', {
+            method: 'POST',
+            body: {
+                name: nume,
+                parola: parola,
+            }
+        })
+    }
     return(
     <div className="signup-container">
         <div className="title-wrapper">
@@ -30,7 +40,9 @@ export default function SignUpPage() {
         <div className="button-wrapper">
                 <button
                     onClick={()=>{
-                    console.log(remembername, ">>", rememberphone, ">>", remembermail, ">>", rememberpassword, ">>", rememberconfirmpass)
+                        handlesignUp(remembername, rememberpassword);
+                        console.log(remembername, ">>", rememberphone, ">>", remembermail, ">>", rememberpassword, ">>", rememberconfirmpass)
+                        
                 }}>
                     
                     Sign Up
