@@ -4,6 +4,7 @@ import itImage from "../../../assets/it.png"
 
 
 import { useState } from "react"
+import { Link } from "react-router-dom"
 
 export default function BaraSus() {
 
@@ -18,8 +19,8 @@ export default function BaraSus() {
 
             <div className="chestii">
                 <a href="#">Search</a>
-                <a href="#">Login</a>
-                <a href="#" className="register">Register</a>
+                <Link to="/login-page" >Login</Link>
+                <Link to="/sign-up" className="register">Register</Link>
             </div>
 
         </div>

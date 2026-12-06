@@ -2,7 +2,7 @@ import "./input.css"
 
 export default function InputOMG(props){
 
-    const {text, image, setThing} = props;
+    const {text, image, setThing, index} = props;
 
 
     const handleChange = (e) => {
