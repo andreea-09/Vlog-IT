@@ -62,8 +62,14 @@ Pe fundal, am adaugat imagine avute pe Figma, insa am ales sa il personalizez pr
 
 Dupa aceea am fost introdusa in backend: am creat un server care sa ruleze continuu si am creat rutele pentru a putea naviga pe mai multe pagini signup -> login (-> forgot-password) -> profile page,
 in care apar video-urile si informatiile utilizatorului (numele sau, numarul de subscribe-uri si optiunea de editarea profilului). In plus, prin server, am putut tine minte informatiile introduse de
-utilizator (precum numele, telefonul, mailul, parola) si puteau si observate in consola (comdada
-Ctr+Shift+J).
+utilizator (precum numele, telefonul, mailul, parola) si puteau si observate in consola (comdada Ctr+Shift+J).
+
+Of course ca am intampinat si probleme (multe chiar :]] ), dar am reusit sa le rezolv atat documentandu-ma, cat si intreband si cerand sfaturi. Cateva probleme au fost:
+- cand nu puteam testa codul si credeam ca l am facut praf, dar , de fapt, nu pornisem server ul local (aici eram la inceput de tot)
+- cand ma luptam sa adaug un header pe pagina de sign up si nu stiam ca trebuia sa mai fac un container (si aici eram la inceput de tot :] )
+- sau cand nu puteam accesa slot-urile de full name, phone si mail, intrucat era un container deasupra lor si ma bloca
+In final, am inteles ca cel mai bine este sa ceri ajutorul, sa comunici si sa tin minte ca toata lumea a avut un inceput in orice. Nimeni nu se naste invatat si fiecare eroare sau blocaj trebuie privit
+ca pe o opotunitate de invatare.
 
 Desi aceasta proba a luat sfarsit, mai mult ca sigur voi continua cu dezvolatare acestui proiect:
 - posibilitatea de a incarca videoclip uri
