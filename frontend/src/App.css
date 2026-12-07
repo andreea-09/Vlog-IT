@@ -14,7 +14,7 @@
 
 .pisu-wrapper{
   position: absolute;
-  z-index: 0;
+  z-index: -1;
   top: 200px;
   left: 10%;
   width: 80%;

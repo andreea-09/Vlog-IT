@@ -5,12 +5,16 @@ import lockImage from "../../assets/lock.png"
 
 import { useState } from "react"
 import { Link } from "react-router-dom"
-// import { useNavigate } from "react-router-dom"
+import { Routes, Route, Navigate } from "react-router-dom"
+import { useNavigate } from "react-router-dom"
+// import { Link, useNavigate } from "react-router-dom"
 
 export default function LoginPage() {
 
     const [remembermail, setRememberMail] = useState();
     const [rememberpassword, setRememberPassword] = useState();
+
+    const navigate = useNavigate();
 
     const server = 'http://localhost:6969/user-post'
     async function handlesignUp(mail, parola){
@@ -25,7 +29,7 @@ export default function LoginPage() {
             body: JSON.stringify(requestBody),
         })
 
-        // Navigate("/profile-page");
+        navigate("/profile-page");
 
         console.log(croiImiDaTigari);
     }
@@ -54,7 +58,7 @@ export default function LoginPage() {
 
             <div className="trimitere-link">
                     <Link to="/forgot-password" className="forgot-pass-link">Forgot password?</Link>
-                    <p> No account? Press here to <Link to="/sign-up" className="sign-up-link">sign Up</Link></p>
+                    <p> No account? Press here to <Link to="/" className="sign-up-link">sign Up</Link></p>
                 </div>
 
      </div>

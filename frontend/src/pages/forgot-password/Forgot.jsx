@@ -27,7 +27,7 @@ export default function ForgotPassword() {
     //     console.log(croiImiDaTigari);
     // }
     return(
-    <div className="forgot-pass-container">
+    <div className="forgot-container">
         <div className="title-wrapper">
             <p>Forgot password</p>
         </div>

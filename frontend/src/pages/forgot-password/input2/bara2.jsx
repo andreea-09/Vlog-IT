@@ -20,7 +20,7 @@ export default function BaraSusForgot() {
             <div className="chestii">
                 <a href="#">Most liked</a>
                 <Link to="/login-page" className="login">Login</Link>
-                <Link to="/sign-up">Register</Link>
+                <Link to="/">Register</Link>
             </div>
 
         </div>

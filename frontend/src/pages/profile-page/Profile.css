@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+.profile-container{
+    height: 700px;
+    width: 1300px;
+    background-color:#6E44FF;
+    border-radius: 5%;
+}
+.header-container{
+    height: 200px;
+    width: 1220px;
+    border-top-left-radius: 5%;
+    border-top-right-radius: 5%;
+    display: flex;
+    justify-content: center;
+    background-color: red;
+    padding: 0 40px;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: left;
+    /* vertical-align: middle; */
+    display: flow-root;
+    align-items: line;
+}
+
+.inputs-wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* border: 2px solid red; */
+    height: 50%;
+    
+    input::placeholder{
+        color: white;
+        opacity: 0.9;
+    }
+
+}
+
+.button-wrapper{
+    display:flex;
+    justify-content: left;
+    align-items: center;
+    height: 20%;
+}
+
+button{
+    width: 200px;
+    height: 50px;
+    border:none;
+    border-radius: 10px;
+    background-color: #4d4d4d;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 25px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    margin-top: 30px;
+    cursor: pointer;    
+}
+
+.cerc-wrapper{
+    position: absolute;
+    justify-content: left;
+    height: 800px;
+    /* left: 500px;
+    top: 100px; */
+    z-index: 11;
+}
+
+cam-img{
+    position: absolute;
+    height: 250px;
+    z-index: 12;
+}
+
+/* .camera-profil-wrapper{
+    position: absolute;
+    height: 250px;
+    top: 322px;
+    left: 565px;
+    z-index: 12;
+} */
