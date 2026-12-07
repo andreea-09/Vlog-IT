@@ -1,19 +1,62 @@
-# React + Vite
+Proiectul "Vlog IT" a fost o adevarata experienta.
+Au fost momente in care ma intrebam daca voi reusi vreodata sa trec macar de frontend, dar si momente pline de extaz (cand dispareau in sfarsit erorile) si, bineinteles, momente pline de curiozitate in legatura cu diferitele elemente de cod. Astfel, prin dorinta de a cunoaste cat mai mult si prin ajutorul si sprijinul acordat de mentorul meu, Vlad Ciclosan, am reusit sa dobandesc si sa stapanesc o multitudine de cunostinte.
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Pentru crearea acestui proiect m-am folosit de:
+- Figma: pentru facilitarea dezvoltarii si crearii design-ului web
+- Styling prin CSS
+- Fonturile google
+- Github
+- Node.js: pentru rularea codului, folosindu-ma de un server
+- MongoDB: pentru datele in format JSON
+- MongoDB Compass (GUI): pentru a vizualiza si modifica datele mai usor
+- Postman: pentru API-uri si pentru a vedea raspunsurile date de server
+- Git: pentru a urmari modificarile facute in cod si pentru a ma intoarce la versiunile anterioare
 
-Currently, two official plugins are available:
+Arhitectura proiectului:
+-proba IT
+    -.postman
+    -backend ->server ul
+    -frontend ->dezvoltata in react+vite
+        -node_modules -> bibliotecile instalate folosindu ma de npm
+        -public
+        -src ->codul sursa
+            -assets ->imaginile si iconitele
+            -pages -> paginile principale ale aplicatiei
+                -forgot-password ->pagina pt recuperarea parolei
+                -login-page -> pagina de logare
+                -profile-page ->pagina de profil a utilizatorului
+                -sign-up ->pagina de inregistrare
+            -App.css -> stilul css
+            -App.jsx -> apelarea functiilor si gestionarea rutelor
+            -index.css ->stiluri CSS globale aplicate in intreaga aplicatie
+            -main.jsx -> confera aplicatiei sa foloseasca react-ul
+            -.gitignore -> lista a fisierelor si folderelor
+            -.oxlintrc.json -> fisierul pentru Oxlint
+            -index.html -> sablonul principal al HTML-ului
+            -package-lock.json
+            -package.json -script urile rulate, precum npm run dev (porneste serverul local)
+            -README.md -> documentatia
+            -vite.config.js -> pentru bundler-ul vite
+    -postman
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+In terminal, in bash:
+- cd frontend: sa schimb directorul
+    -npm run dev: sa pornesc serverul local
+-cd backend: sa schimb directorul
+    -npm run ViataDeCaine: sa pornesc serverul, cu un port
 
-## React Compiler
+Codul:
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Am inceput cu frontend-ul: am creat pagina de inceput cu signup-page ul.
+Pe fundal, am adaugat imagine avute pe Figma, insa am ales sa il personalizez prin o poza cu o pisicuta la calculator :]
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+Dupa aceea am fost introdusa in backend: am creat un server care sa ruleze continuu si am creat rutele pentru a putea naviga pe mai multe pagini signup -> login (-> forgot-password) -> profile page, in care apar video-urile si informatiile utilizatorului (numele sau, numarul de subscribe-uri si optiunea de editarea profilului). In plus, prin server, am putut tine minte informatiile introduse de utilizator (precum numele, telefonul, mailul, parola) si puteau si observate in consola (comdada
+Ctr+Shift+J).
 
-## Expanding the Oxlint configuration
+Desi aceasta proba a luat sfarsit, mai mult ca sigur voi continua cu dezvolatare acestui proiect:
+- posibilitatea de a incarca videoclip uri
+- functionalitatea completa a butoanelor: edit profile, create post, filters
+- implementarea cautarii video urilor (search)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+In fila pentru proba scrie astfel : "și dacă doriți, să menționați ce ați învățat de-a lungul acestei perioade de 3 săptămâni".
+Sa spun onest, eu am invatat totul aici :)) Am venit de la liceu cu niste cunostinte oarecum banale, putin practice, iar aici am reusit sa invat, sa ma dezvolt si imi regasesc dorinta de a inventa, de a crea si de a pune un zambet pe fata oricui prin mici idei creative (fac referire la poza cu pisica :])

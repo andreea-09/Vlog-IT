@@ -1,55 +1,61 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 .profile-container{
-    height: 700px;
-    width: 1300px;
+    min-height: 85vh;
+    width: 75%;
     background-color:#6E44FF;
     border-radius: 5%;
-}
-.header-container{
-    height: 200px;
-    width: 1220px;
-    border-top-left-radius: 5%;
-    border-top-right-radius: 5%;
-    display: flex;
-    justify-content: center;
-    background-color: red;
-    padding: 0 40px;
-    font-family: Montserrat;
-    font-weight: 700;
-    font-style: Bold;
-    font-size: 36px;
-    line-height: 100%;
-    letter-spacing: 0%;
-    text-align: left;
-    /* vertical-align: middle; */
-    display: flow-root;
-    align-items: line;
-}
-
-.inputs-wrapper{
     display: flex;
     flex-direction: column;
-    justify-content: space-around;
-    /* border: 2px solid red; */
-    height: 50%;
-    
-    input::placeholder{
-        color: white;
-        opacity: 0.9;
-    }
+}
+.header-container{
+    height: 25%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 5%;
+    padding: 0 40px;
+    box-sizing: border-box;
+    color: white;
+    font-family: Montserrat;
+    border-bottom-style: solid;
+    border-bottom-style: white;
+    border-bottom-style: 1px;
+}
 
+.nume-container p{
+    margin: 0;
+    flex-direction: column;
+    gap: 10px
+}
+
+.nume-wrapper{
+    margin: 0;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 100%;
+}
+
+.sub-container{
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.sub-wrapper{
+    font-weight: 700;
+    font-size: 18px;
 }
 
 .button-wrapper{
-    display:flex;
+    display:center;
     justify-content: left;
     align-items: center;
     height: 20%;
 }
 
 button{
-    width: 200px;
-    height: 50px;
+    width: 170px;
+    height: 70px;
     border:none;
     border-radius: 10px;
     background-color: #4d4d4d;
@@ -57,7 +63,7 @@ button{
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
-    font-size: 25px;
+    font-size: 140%;
     line-height: 100%;
     letter-spacing: 0%;
     text-align: center;
@@ -67,24 +73,123 @@ button{
 }
 
 .cerc-wrapper{
-    position: absolute;
+    position: relative;
     justify-content: left;
-    height: 800px;
-    /* left: 500px;
-    top: 100px; */
+    height: -20%;
+    width: auto;
     z-index: 11;
 }
 
-cam-img{
+.cerc-img{
+    height: auto;
+    width: 100%;
+}
+
+.cam-img{
     position: absolute;
-    height: 250px;
+    top: 40%;
+    left: 35%;
+    height: 20%;
     z-index: 12;
 }
 
-/* .camera-profil-wrapper{
-    position: absolute;
-    height: 250px;
-    top: 322px;
-    left: 565px;
-    z-index: 12;
-} */
+.myvlogs-container{
+    padding: 20px 40px;
+    color: white;
+    font-family: Montserrat;
+    box-sizing: border-box;
+}
+
+.post-filter{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.myvlogs-title{
+    margin: 0;
+    font-weight: 700;
+    font-size: 24px;
+}
+
+.profile-btn{
+    width: auto;
+    height: 40px;
+    padding: 0 24px;
+    margin-top: 0;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    background-color: #4d4d4d;
+    color: white;
+    font-family: Montserrat;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.vloguri{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px 50px;
+    overflow-y: auto;
+    max-height: 600px;
+}
+
+.vlog-container{
+    height: 200px;
+    width: 350px;
+    background-color: #D9D9D9;
+    border: 2px solid #4d4d4d;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.vlog-play{
+    font-size: 40px;
+    color: #222;
+}
+
+.vlog-card{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    width: 75%;
+}
+
+.vlog-thumb{
+    height: 130px;
+    background-color: #d9d9d9;
+    border: 2px solid #4d4d4d;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    color: #222;
+}
+
+.vlog-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vlog-title{
+    margin: 0;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.vlog-dots{
+    margin: 0;
+}
+
+.vlog-views{
+    margin: 0;
+    font-size: 11px;
+    font-weight: 700;
+}

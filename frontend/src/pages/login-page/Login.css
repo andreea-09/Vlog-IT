@@ -1,9 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 .login-container{
-    height: 700px;
-    width: 650px;
+    height: 80%;
+    width: 40%;
     background-color:#6E44FF;
     border-radius: 15%;
+    padding: 20px;
 }
 .title-wrapper{
     color:white;
@@ -33,30 +34,29 @@
 
 }
 
-.button-wrapper{
+.login-button-wrapper{
     display:flex;
     justify-content: center;
     align-items: center;
     height: 20%;
 }
 
-button{
+login-button{
     width: 50%;
     height: 50%;
-    border:none;
+    border: none;
     border-radius: 10px;
-    background-color: #322E33;
+    background-color: #322e33;
     color: white;
     font-family: Montserrat;
     font-weight: 700;
-    font-style: Bold;
-    font-size: 36px;
-    line-height: 100%;
-    letter-spacing: 0%;
+    font-size: 250%;
     text-align: center;
-    vertical-align: middle;
-    margin-top: 0px;
-    cursor: pointer;    
+    margin-top: -10%;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;   
 }
 
 .trimitere-link{
@@ -65,14 +65,14 @@ button{
     font-family: Montserrat;
     font-weight: 700;
     font-style: Bold;
-    font-size: 15px;
+    font-size: 100%;
     line-height: 100%;
     letter-spacing: 0%;
     flex-direction: column;
     align-items: center;
     display: flex;
     text-decoration: none;
-    margin-top: -20px;
+    margin-top: -5%;
 }
 
 .forgot-pass-link{

@@ -9,23 +9,6 @@ export default function ForgotPassword() {
 
     const [remembermail, setRememberMail] = useState();
     const navigate = useNavigate();
-
-    // const server = 'http://localhost:6969/user-post'
-    // async function handlesignUp(mail){
-    //     const requestBody = {
-    //             mail: mail,
-    //     }
-    //     console.log(requestBody);
-    //     const croiImiDaTigari = await fetch(server, {
-    //         method: 'POST',
-    //         headers:{ 'content-Type': 'application/json' },
-    //         body: JSON.stringify(requestBody),
-    //     })
-
-    //     navigate("/login-page");
-
-    //     console.log(croiImiDaTigari);
-    // }
     return(
     <div className="forgot-container">
         <div className="title-wrapper">
@@ -35,15 +18,15 @@ export default function ForgotPassword() {
             <InputOMG text={'Mail'} image={mailImage} setThing={setRememberMail}/>
         </div>
         <div className="button-wrapper">
-                <button
+                <forgot-button
                     onClick={()=>{
-                        // handlesignUp(remembermail);
+                        handlesignUp(remembermail);
                         console.log(remembermail)
                         
                 }}>
                     
                     Send
-                </button>
+                </forgot-button>
         </div>
 
      </div>

@@ -44,8 +44,8 @@ export default function LoginPage() {
             <InputOMG text={'Mail'} image={mailImage} setThing={setRememberMail}/>
             <InputOMG text={'Password'} image={lockImage} setThing={setRememberPassword}/>
         </div>
-        <div className="button-wrapper">
-                <button
+        <div className="login-button-wrapper">
+                <login-button
                     onClick={()=>{
                         handlesignUp(remembermail, rememberpassword);
                         console.log(remembermail, ">>", rememberpassword);
@@ -53,12 +53,12 @@ export default function LoginPage() {
                 }}>
                     
                     Log in
-                </button>
+                </login-button>
         </div>
 
             <div className="trimitere-link">
                     <Link to="/forgot-password" className="forgot-pass-link">Forgot password?</Link>
-                    <p> No account? Press here to <Link to="/" className="sign-up-link">sign Up</Link></p>
+                    <p> No account? Press here to <Link to="/sign-up" className="sign-up-link">sign Up</Link></p>
                 </div>
 
      </div>

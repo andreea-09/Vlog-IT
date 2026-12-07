@@ -54,8 +54,8 @@ export default function SignUpPage() {
             <InputOMG text={'Password'} image={lockImage} setThing={setRememberPassword}/>
             <InputOMG text={'Confirm Password'} image={lockImage} setThing={setRememberConfirmPass}/>
         </div>
-        <div className="button-wrapper">
-                <button
+        <div className="signup-button-wrapper">
+                <signup-button
                     onClick={()=>{
                         handlesignUp(remembername, rememberphone, remembermail, rememberpassword, rememberconfirmpass);
                         console.log(remembername, ">>", rememberphone, ">>", remembermail, ">>", rememberpassword, ">>", rememberconfirmpass)
@@ -63,7 +63,7 @@ export default function SignUpPage() {
                 }}>
                     
                     Sign Up
-                </button>
+                </signup-button>
         </div>
 
      </div>
