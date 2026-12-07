@@ -69,7 +69,7 @@ Of course ca am intampinat si probleme (multe chiar :]] ), dar am reusit sa le r
 - cand ma luptam sa adaug un header pe pagina de sign up si nu stiam ca trebuia sa mai fac un container (si aici eram la inceput de tot :] )
 - sau cand nu puteam accesa slot-urile de full name, phone si mail, intrucat era un container deasupra lor si ma bloca
 In final, am inteles ca cel mai bine este sa ceri ajutorul, sa comunici si sa tin minte ca toata lumea a avut un inceput in orice. Nimeni nu se naste invatat si fiecare eroare sau blocaj trebuie privit
-ca pe o opotunitate de invatare.
+ca pe o oprtunitate de invatare.
 
 Desi aceasta proba a luat sfarsit, mai mult ca sigur voi continua cu dezvolatare acestui proiect:
 - posibilitatea de a incarca videoclip uri
@@ -79,3 +79,7 @@ Desi aceasta proba a luat sfarsit, mai mult ca sigur voi continua cu dezvolatare
 In fila pentru proba scrie astfel : "și dacă doriți, să menționați ce ați învățat de-a lungul acestei perioade de 3 săptămâni".
 Sa spun onest, eu am invatat totul aici :)) Am venit de la liceu cu niste cunostinte oarecum banale, putin practice, iar aici am reusit sa invat, sa ma dezvolt si imi regasesc dorinta de a inventa, de a crea
 si de a pune un zambet pe fata oricui prin mici idei creative (fac referire la poza cu pisica :] )
+
+Mult succes la rezolvat bug-uri, cafele si energizante cat mai multe si sper sa ne auzim cat mai curand cu vesti bune <3
+Numai bile! 
+-Andreea
